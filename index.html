@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>じゃんけんアプリ</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app">
+    <h1>じゃんけんアプリ</h1>
+    <p>好きな手を選んでください。</p>
+
+    <div class="hands" aria-label="じゃんけんの手">
+      <button type="button" data-hand="グー">グー</button>
+      <button type="button" data-hand="チョキ">チョキ</button>
+      <button type="button" data-hand="パー">パー</button>
+    </div>
+
+    <section class="result" aria-live="polite">
+      <p><strong>ユーザーの手:</strong> <span id="user-hand">-</span></p>
+      <p><strong>コンピューターの手:</strong> <span id="computer-hand">-</span></p>
+      <p><strong>勝敗結果:</strong> <span id="game-result">-</span></p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
